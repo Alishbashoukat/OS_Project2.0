@@ -7,7 +7,7 @@ publish-linux/
 .user
 .suo
 
-# Secrets, logs and archives (do not upload)
+# Secrets, logs and archives
 appsettings.json
 appsettings.Development.json
 login_log.txt
