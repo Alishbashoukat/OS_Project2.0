@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "DemoProject\\DemoProject.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\OTPwindow\\OTPwindow.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

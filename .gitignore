@@ -1,0 +1,14 @@
+# Visual Studio and build output
+.vs/
+[Bb]in/
+[Oo]bj/
+publish/
+publish-linux/
+.user
+.suo
+
+# Secrets, logs and archives (do not upload)
+appsettings.json
+appsettings.Development.json
+login_log.txt
+.log
